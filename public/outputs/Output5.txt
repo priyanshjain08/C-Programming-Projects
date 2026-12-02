@@ -1,0 +1,2 @@
+Enter a Number - 17
+Number 17 is a Prime Number.

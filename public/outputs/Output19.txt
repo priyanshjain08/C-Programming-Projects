@@ -1,0 +1,4 @@
+Enter a Limit -- 5
+Series is --- 
+
+1 8 72 46 521 

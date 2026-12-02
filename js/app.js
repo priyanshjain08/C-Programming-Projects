@@ -45,14 +45,20 @@ const $=id=>document.getElementById(id);
 let current=0,rawCode='';
 // Real file names are Program1.c ... Program20.c (capital P); Program12 ends in .C
 const FILES=Array.from({length:20},(_,i)=>`programs/Program${i+1}.${i+1===12?'C':'c'}`);
-async function getCode(i){
- try{const r=await fetch(FILES[i]);if(!r.ok)throw 0;return (await r.text()).replace(/\r\n/g,'\n').replace(/\n+$/,'');}
- catch(e){const b=EMBEDDED[i+1];if(b)return b.code;throw new Error('Cannot load file');}
+const OUTFILES=Array.from({length:20},(_,i)=>`outputs/Output${i+1}.txt`);
+async function getText(url){
+ const r=await fetch(url);if(!r.ok)throw new Error('Cannot load '+url);
+ return (await r.text()).replace(/\r\n/g,'\n').replace(/\n+$/,'');
 }
-function showOutput(i){
- const o=(typeof OUTPUTS!=='undefined'&&OUTPUTS[i+1])||'No sample output for this program yet.';
- const body=esc(o).replace(/\u0001([^\u0002]*)\u0002/g,'<span class="in">$1</span>').replace(/(──── screen cleared ────)/g,'<span class="cls">$1</span>');
- $('term').innerHTML='<span class="ps">C:\\CProgramming&gt; '+FILES[i].split('/')[1].replace(/\.[cC]$/,'.exe')+'</span>\n'+body+'<span class="cur"></span>';
+const getCode=i=>getText(FILES[i]);
+async function showOutput(i){
+ const ps='<span class="ps">C:\\CProgramming&gt; '+FILES[i].split('/')[1].replace(/\.[cC]$/,'.exe')+'</span>\n';
+ $('outlink').href=OUTFILES[i];
+ let o;
+ try{o=await getText(OUTFILES[i]);}catch(e){o='Sample output could not be loaded.';}
+ if(i!==current)return;
+ const body=esc(o).replace(/(──── screen cleared ────)/g,'<span class="cls">$1</span>');
+ $('term').innerHTML=ps+body+'<span class="cur"></span>';
  $('term').scrollTop=0;
 }
 async function loadFile(i){
@@ -62,7 +68,7 @@ async function loadFile(i){
  $('fname').textContent=FILES[i].split('/')[1];
  showOutput(i);
  $('prev').disabled=i===0;$('next').disabled=i===19;
- try{rawCode=await getCode(i);}catch(e){rawCode='';$('output').textContent=e.message;$('gutter').textContent='';return;}
+ try{rawCode=await getCode(i);}catch(e){rawCode='';$('output').textContent='Cannot load file';$('gutter').textContent='';return;}
  $('output').innerHTML=highlight(rawCode);
  $('gutter').textContent=rawCode.split('\n').map((_,n)=>n+1).join('\n');
  $('codeWrap').scrollTop=0;

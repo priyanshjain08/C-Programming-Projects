@@ -1,0 +1,30 @@
+Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+2
+Column size--
+2
+Enter rows and columns 
+Enter first matrix rows and columns 
+Enter Row size 
+2
+Column size--
+2
+Enter first matrix elements --
+1
+2
+3
+4
+Enter second matrix elements --
+5
+6
+7
+8
+First and second matrix elements are--First matrix elements are--
+1  2  3  4  Second matrix elements are--
+5  6  7  8  
+
+After Multiplication--
+
+19   22   
+43   50   
