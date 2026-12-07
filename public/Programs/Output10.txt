@@ -1,0 +1,35 @@
+================================
+       SEARCHING MODULE
+================================
+
+1. Linear Search
+2. Binary Search
+3. Exit
+
+Enter Your Choice: 1
+──── screen cleared ────
+LINEAR SEARCH MODULE
+
+Enter 10 Array Elements:
+
+Enter Element 1: 44
+Enter Element 2: 55
+Enter Element 3: 33
+Enter Element 4: 22
+Enter Element 5: 45
+Enter Element 6: 8
+Enter Element 7: 2
+Enter Element 8: 23
+Enter Element 9: 1
+Enter Element 10: 4
+
+Array Elements are:
+
+44  55  33  22  45  8  2  23  1  4  
+
+Enter Data to Find: 45
+
+Data Found: 45
+Position: 5
+
+Do you want to continue? Press 1 else any key: 

@@ -1,0 +1,4 @@
+Enter a Number to find Binary -- 25
+Value of N is -- 25
+
+Binary of 25 is -- 11001

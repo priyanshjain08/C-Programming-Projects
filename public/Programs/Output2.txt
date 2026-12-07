@@ -1,0 +1,9 @@
+Enter a Number--45
+Number is a Two digit Number
+
+Do you want to continue this code? If yes press 1 else any other key1
+──── screen cleared ────
+Enter a Number--456
+Number is a Three digit Number
+
+Do you want to continue this code? If yes press 1 else any other keyn

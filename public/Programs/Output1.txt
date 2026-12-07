@@ -1,0 +1,16 @@
+Enter Student's Details -- 
+Enter Student's Name --Bhumi Pundhir
+Enter Marks Details -- 
+C Programming (0-100) - 78
+Computer Fundamentals (0-100) - 85
+Operating System (0-100) - 72
+
+Student's details are -- 
+
+Student's Name -- Bhumi Pundhir
+Marks of C Programming -- 78.00
+Marks of Computer Fundamentals -- 85.00
+Marks of Operating System -- 72.00
+Total Marks -- 235.00/300 
+Percentage -- 78.33% 
+Division -- First Division

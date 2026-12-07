@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Program Viewer</title>
+    <link rel="stylesheet" href="../css/viewer.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="back-btn">← Back to Universe</a>
+        <h1 id="program-title">C Program</h1>
+        <button id="copy-btn" type="button">Copy Code</button>
+    </header>
+
+    <main>
+        <section class="program-details" aria-labelledby="program-detail-title">
+            <span class="program-label">PROGRAM DETAILS</span>
+            <h2 id="program-detail-title">Program Title</h2>
+            <p id="program-detail-description">Program description will appear here.</p>
+        </section>
+
+        <section class="code-window" aria-label="C source code">
+            <div class="window-header">
+                <span>● ● ●</span>
+                <span id="file-name">Program1.c</span>
+            </div>
+            <pre><code id="code-content">Loading code...</code></pre>
+        </section>
+
+        <section class="code-window output-window" aria-label="Program output">
+            <div class="window-header">
+                <span>● ● ●</span>
+                <span id="output-file-name">Output1.txt</span>
+            </div>
+            <pre><code id="output-content">Loading output...</code></pre>
+        </section>
+    </main>
+
+    <script src="../js/viewer.js"></script>
+</body>
+</html>

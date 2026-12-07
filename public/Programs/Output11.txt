@@ -1,0 +1,23 @@
+Enter 10 Array Elements: 
+
+Enter Element 1:12
+Enter Element 2:25
+Enter Element 3:31
+Enter Element 4:47
+Enter Element 5:56
+Enter Element 6:63
+Enter Element 7:78
+Enter Element 8:84
+Enter Element 9:91
+Enter Element 10:100
+Array Elements are -- 
+
+12  25  31  47  56  63  78  84  91  100  
+
+Enter New Element Data -- 50
+
+Enter Position To Insert New Element -- 4
+
+After Insert New Element, Array Elements --
+
+12  25  31  47  50  56  63  78  84  91  100  

@@ -1,0 +1,6 @@
+Enter a string --CODE
+
+
+series of string is --
+
+C CO COD CODE O OD ODE D DE E 
