@@ -179,4 +179,7 @@ If you find a bug or have an idea for a new feature, feel free to open an issue 
 
 If you like this project, consider giving it a **star ⭐ on GitHub**!
 
-Made with ❤️ using HTML, CSS, JavaScript and C.
+<h3 align="center">Made with ❤️ by Priyansh Jain</h3>
+<p align="center">
+  Built with HTML, CSS, JavaScript & C
+</p>
