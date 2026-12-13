@@ -1,5 +1,15 @@
 {
   "projects": {
+<<<<<<< HEAD
     "default": "c-programming-projects"
   }
 }
+=======
+    "default": "c-programming-projects",
+    "c-programs": "c-programming-projects",
+    "cproject": "c-programming-projects"
+  },
+  "targets": {},
+  "etags": {}
+}
+>>>>>>> 7d2e3ed (Add files)

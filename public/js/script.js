@@ -59,7 +59,14 @@ for (let orbit = 0; orbit < orbitCount; orbit++) {
 
         planet.style.left = `calc(50% + ${x}px)`;
         planet.style.top = `calc(50% + ${y}px)`;
+
         planet.textContent = String(programIndex + 1).padStart(2, "0");
+
+        const planetLabel = document.createElement("span");
+        planetLabel.classList.add("planet-label");
+        planetLabel.textContent = String(programIndex + 1).padStart(2, "0");
+        planet.appendChild(planetLabel);
+
         planet.dataset.index = programIndex;
         planet.dataset.tooltip = programs[programIndex].description;
         planet.setAttribute("aria-label", `Program ${programIndex + 1}: ${programs[programIndex].title}`);
